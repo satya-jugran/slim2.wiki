@@ -139,3 +139,8 @@ This endpoint is used to place a new delivery request in our forward delivery sy
 	following fields
 		o product_name (String): Name of the product to be deliver
 		o client_sku_id (String): Sku Id provided by you if any (not mandatory)
+
+# Sample Error Response
+	 {"message": "Invalid Client"} (if token is not valid)
+	 {"errors": "awb_number: [This field must be unique]”} (in case of errors in
+	delivery request details, field name with error description)
